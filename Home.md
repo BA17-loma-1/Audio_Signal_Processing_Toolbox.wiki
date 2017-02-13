@@ -6,4 +6,4 @@ Studiengang Informatik, ZHAW School of Engineering
 ## Repositories
 | Repository |  Status | Image |
 | --- | --- | --- |
-| [BA17-loma-1/BA17_loma_1](https://github.com/BA17-loma-1/BA17_loma_1) | [![Travis Build Status](https://travis-ci.org/BA17-loma-1/BA17_loma_1.svg?branch=master)](https://travis-ci.org/BA17-loma-1/BA17_loma_1) [![Coverage Status](https://coveralls.io/repos/github/BA17-loma-1/BA17_loma_1/badge.svg?branch=master)](https://coveralls.io/github/BA17-loma-1/BA17_loma_1?branch=master) |
+| [BA17-loma-1/Audio_Signal_Processing_Toolbox](https://github.com/BA17-loma-1/Audio_Signal_Processing_Toolbox) | [![Travis Build Status](https://travis-ci.org/BA17-loma-1/BA17_loma_1.svg?branch=master)](https://travis-ci.org/BA17-loma-1/BA17_loma_1) [![Coverage Status](https://coveralls.io/repos/github/BA17-loma-1/BA17_loma_1/badge.svg?branch=master)](https://coveralls.io/github/BA17-loma-1/BA17_loma_1?branch=master) |
