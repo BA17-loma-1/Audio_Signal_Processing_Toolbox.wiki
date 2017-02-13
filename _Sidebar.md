@@ -11,6 +11,10 @@
 
 * [[Technical Documentantion|Technical-documenation]]
 
+## Signal Processing
+* [[FFT]]
+* [[Filters]]
+
 ## Miscellaneous
 
 * [[Links, materials and tools]]
