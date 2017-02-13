@@ -9,9 +9,9 @@
 
 ### Code & CI Tools
 
-* Code: [Github](https://github.engineering.zhaw.ch/georgrem/BA17_loma_1)
+* Code: [Github](https://github.com/BA17-loma-1/Audio_Signal_Processing_Toolbox/)
 * Developer Documentation: Committed Markdown files, versioned inside the respective code repository.
-* Testing / Continuous Integration: [Travis CI](https://travis-ci.org/BA17-loma-1/BA17_loma_1)
+* Testing / Continuous Integration: [Travis CI](https://travis-ci.org/BA17-loma-1/Audio_Signal_Processing_Toolbox)
 * Deployment: 
 
 ### Planning Tools
