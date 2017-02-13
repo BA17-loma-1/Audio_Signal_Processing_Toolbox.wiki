@@ -16,14 +16,14 @@
 
 ### Planning Tools
 
-* Issues & Scrum Board: [YouTrack](https://androidspt.myjetbrains.com/)
-* Documentation: Github Wiki. For more complex documents, we use other tools
+* Issue tracking and project management: [YouTrack](https://androiddsptoolbox.myjetbrains.com/)
+* Documentation: Github Wiki. For more complex documents, we use Office365
 * Communication: The team uses Telegram. Github commits are automatically pushed to the chat.
-* Meetings: At least once a week. Day of the week tbd.
+* Meetings: weekly on Monday morning
 
 ### YouTrack
 
-YouTrack by JetBrains is used for issue tracking and Scrum support. Link: https://androidspt.myjetbrains.com/
+YouTrack by JetBrains is used for issue tracking and project management support. Link: https://androiddsptoolbox.myjetbrains.com/
 
 To login, please click the Github icon on the bottom of the login screen to use your Github credentials.
 
