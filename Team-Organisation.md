@@ -1,5 +1,3 @@
-## Team
-
 | Name | Function | Responsibilities |
 | --- | --- | --- |
 | Rémi Georgiou | Member ||
