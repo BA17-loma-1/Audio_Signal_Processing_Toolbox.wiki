@@ -2,6 +2,8 @@
 ## Bachelorarbeit 2017
 Studiengang Informatik, ZHAW School of Engineering
 
+Entwicklung einer Toolbox zur Signalverarbeitung auf Android.
+
 
 ## Repositories
 | Repository |  Status | Image |
