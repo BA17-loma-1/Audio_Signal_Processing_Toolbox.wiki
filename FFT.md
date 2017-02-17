@@ -7,7 +7,7 @@ N ist die Blocklänge (Anzahl Abtastwerte).
 Die DFT teilt die Abtastfrequenz _fs_ in Frequenzbins der Länge df = fs/N auf.
 
 ### Leakage
-Mit der DFT wird das Spektrum der periodisch fortgesetzten Zeitfenstersequenz berechnet. Wählt man eine unpassende Fensterlänge, kann es zu Sprungstellen kommen, welche im Signal nicht enthalten waren. Das resultierende Spektrum weist dann zusätliche, auslaufende Spektrallinien auf (Leakage).
+Mit der DFT wird das Spektrum der periodisch fortgesetzten Zeitfenstersequenz berechnet. Wählt man eine unpassende Fensterlänge, kann es zu Sprungstellen kommen, welche im Signal nicht enthalten waren. Das resultierende Spektrum weist dann zusätzliche, auslaufende Spektrallinien auf (Leakage).
 
 ![DFT leakage](http://georgiou.ch/zhaw/bait17/img/DFT_leakage.png)
 
