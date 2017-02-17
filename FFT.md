@@ -17,7 +17,7 @@ Die unerwünschten Spektrallinien des Leakage-Effekts werden dabei vor allem dur
 
 ![DFT window](http://www.georgiou.ch/zhaw/bait17/img/DFT_window.png)
 
-Mathematisch gesehen ist die Fensterung eine Multiplikation des zeitdiskreten Signals x[n] mit einer Fensterfunktion w[n]. Fensterfunktionen wie z.B. Hamming, Hanning und Blackman sind Cosinusfunktionen.
+Mathematisch gesehen ist die Fensterung eine Multiplikation des zeitdiskreten Signals x[n] mit einer Fensterfunktion w[n]. Fensterfunktionen wie z.B. Hamming, Hann und Blackman sind Cosinusfunktionen.
 
 ## Fast Fourier Transform
 
