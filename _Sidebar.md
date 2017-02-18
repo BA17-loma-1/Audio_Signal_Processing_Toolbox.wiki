@@ -9,7 +9,8 @@
 
 ## Development
 
-* [[Technical Documentantion|Technical-documenation]]
+* [[Technical Documentation|Technical-documention]]
+* [[Developer Documentation|Developer-documenation]]
 
 ## Signal Processing
 * [[FFT]]
