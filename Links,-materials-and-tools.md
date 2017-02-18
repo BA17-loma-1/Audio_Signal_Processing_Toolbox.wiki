@@ -1,6 +1,13 @@
 ## Android
 * Superpowered (http://www.superpowered.com)
 
+## API
+### Charting
+* AChartEngine (http://achartengine.org/content/javadoc/index.html)
+
+### FFT
+* JTransforms 3.1 (https://wendykierp.github.io/JTransforms/apidocs/)
+
 ## Digital signal processing
 * Introduction to digital filtering (https://www.youtube.com/watch?v=FnpkBE4kJ6Q)
 * KVR Audio forum (http://www.kvraudio.com/forum/)
