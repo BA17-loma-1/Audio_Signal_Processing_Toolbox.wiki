@@ -1,9 +1,5 @@
 # Audio Signal Processing Toolbox for Android
-## Bachelorarbeit 2017
-Studiengang Informatik, ZHAW School of Engineering
-
-Entwicklung einer Toolbox zur Signalverarbeitung auf Android.
-
+## ZHAW School of Engineering, bachelor thesis 2017 in computer science
 
 ## Repositories
 | Repository |  Status | Image |
