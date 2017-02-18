@@ -1,10 +1,21 @@
 ## Discrete Fourier Transform
 
+* DFT
+![DFT](http://www.georgiou.ch/zhaw/bait17/img/DFT_formula.png)
+* Inverse DFT
+![IDFT](http://www.georgiou.ch/zhaw/bait17/img/IDFT_formula.png)
+
+Signal in x[n] und Spektralwerte in X[m].  
+Die Werte in X[m] sind im Allgemeinen komplex.  
+
 Wichtigste Eigenschaft der DFT:
 Aus _N_ Abtastwerten x[n] einer Zeitfenstersequenz der Länge _T_DFT_ werden _N_ komplexe Spektralwerte im Frequenzbereich [0,fs] berechnet.
 N ist die Blocklänge (Anzahl Abtastwerte).
 
-Die DFT teilt die Abtastfrequenz _fs_ in Frequenzbins der Länge df = fs/N auf.
+**Frequenzauflösung**: Die DFT teilt die Abtastfrequenz _fs_ in Frequenzbins der Länge df = fs/N auf.  
+  
+Aus **Symmetriegründen** ist nur die erste Hälfte des DFT-Spektrums in X[m] relevant.
+
 
 ### Leakage
 Mit der DFT wird das Spektrum der periodisch fortgesetzten Zeitfenstersequenz berechnet. Wählt man eine unpassende Fensterlänge, kann es zu Sprungstellen kommen, welche im Signal nicht enthalten waren. Das resultierende Spektrum weist dann zusätzliche, auslaufende Spektrallinien auf (Leakage).
