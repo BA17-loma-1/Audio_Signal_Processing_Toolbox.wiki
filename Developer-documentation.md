@@ -1,9 +1,17 @@
 ## How to change the project language level in Android Studio
 
-Add compile options to build.gradle inside android { ... }:  
+In order to use the new Java 8 language features, the Jack toolchain is needed.
+Enter the following in the module-level **build.gradle** file:  
 
-    compileOptions {  
-        sourceCompatibility JavaVersion.VERSION_1_8 
-        targetCompatibility JavaVersion.VERSION_1_8
-     }
+    android {
+        defaultConfig {
+        ...
+        jackOptions {
+            enable true
+        }
+        compileOptions {
+            sourceCompatibility JavaVersion.VERSION_1_8
+            targetCompatibility JavaVersion.VERSION_1_8
+         }
+    }
 
