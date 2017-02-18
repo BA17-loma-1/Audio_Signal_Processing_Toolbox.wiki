@@ -15,15 +15,15 @@
 ### Planning Tools
 
 * Issue tracking and project management: [YouTrack](https://androiddsptoolbox.myjetbrains.com/)
-* Documentation: Github Wiki. For more complex documents, we use Office365
-* Communication: The team uses Telegram. Github commits are automatically pushed to the chat.
+* Documentation: GitHub Wiki. For more complex documents we use Office365.
+* Communication: The team uses Telegram and Skype.
 * Meetings: weekly on Monday morning
 
 ### YouTrack
 
 YouTrack by JetBrains is used for issue tracking and project management support. Link: https://androiddsptoolbox.myjetbrains.com/
 
-To login, please click the Github icon on the bottom of the login screen to use your Github credentials.
+To login, please click the GitHub icon on the bottom of the login screen to use your GitHub credentials.
 
 **Tip:** Create Dashboard widget with your assigned issues, or issues where you're helping: 
 On the dashboard, add a 'Issues' widget, as search query use: `#{Assigned to me} or Helper: me`
