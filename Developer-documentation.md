@@ -15,3 +15,5 @@ Enter the following in the module-level **build.gradle** file:
          }
     }
 
+## Static code analysis
+We use FindBugs to identify bad practice, dodgy code, vulnerabilities and potential performance issues.
