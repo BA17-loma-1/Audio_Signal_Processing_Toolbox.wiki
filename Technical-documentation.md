@@ -44,7 +44,7 @@ Example:
 |36-39        |"data"	           |"data" chunk header. Marks the beginning of the data section.    |4 bytes
 |40-43        |Size of data	   |Number of bytes of data that is included in data section         |4 bytes
 
-The header size is 44 bytes. The rest is audio data.  
+In general the header size is 44 bytes. There may be additional subchunks in Wave data stream. If so, each will have a 4 bytes (char) SubChunkID, 4 bytes of SubChunkSize and SubChunkSize amount of data. The rest is audio data.  
 Source: http://www.topherlee.com/software/pcm-tut-wavformat.html
 
 **Caution:**  Order of samples in a stereo wave file  
