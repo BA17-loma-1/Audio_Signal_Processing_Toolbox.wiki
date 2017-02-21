@@ -40,7 +40,7 @@ Example:
 |24-27        |44100               |Sample Rate - Number of Samples per second [kSPS or Hz].|4 bytes         |4 bytes
 |28-31        |176400              |Bytes per second = speed of data stream (Sample Rate * BitsPerSample * Channels) / 8.   |4 bytes
 |32-33        |4                   |Block alignment (BitsPerSample * Channels) / 8.1 - 8 bit mono2 - 8 bit stereo/16 bit mono4 - 16 bit stereo |2 bytes
-|34-35        |16                  |Bits per sample                                                  |2 bytes
+|34-35        |16                  |Quantization bits per sample                                                  |2 bytes
 |36-39        |"data"	           |"data" chunk header. Marks the beginning of the data section.    |4 bytes
 |40-43        |Size of data	   |Number of bytes of data that is included in data section         |4 bytes
 
