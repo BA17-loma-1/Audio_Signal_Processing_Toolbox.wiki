@@ -44,7 +44,7 @@ Example:
 |36-39        |"data"	           |"data" chunk header. Marks the beginning of the data section.    |4 bytes
 |40-43        |Size of data	   |Number of bytes of data that is included in data section         |4 bytes
 
-The rest is audio data.  
+The header size is 44 bytes. The rest is audio data.  
 Source: http://www.topherlee.com/software/pcm-tut-wavformat.html
 
 **Caution:**  Order of samples in a stereo wave file  
