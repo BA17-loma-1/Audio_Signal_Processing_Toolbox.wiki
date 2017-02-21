@@ -17,3 +17,9 @@ Enter the following in the module-level **build.gradle** file:
 
 ## Static code analysis
 We use FindBugs to identify bad practice, dodgy code, vulnerabilities and potential performance issues.
+
+## Jack compiler
+Jack is the new Android toolchain for building.
+However, it fails to build our project with the dependency org.apache.commons.math3.
+Since Java language level 1.8 is not supported in API 19, we can build without Jack.
+To fix this delete jackOptions and compileOptions in your module-level build.gradle file.
