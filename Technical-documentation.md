@@ -14,7 +14,7 @@
             end
         X(m+1) = Xm;
     end
-    
+
     % IDFT
     xx = zeros(1,N);
     for n=0:N-1
@@ -24,3 +24,30 @@
         end
         xx(n+1) = 1/N * xn;
     end
+
+## Wave file header format specification
+Example:  
+
+|Positions    |Sample Value        |Description                                                      |Size
+|-------------|--------------------|-----------------------------------------------------------------|-----------
+| 0-3        |"RIFF"              |Marks the file as a riff file. Characters are each 1 byte long.   |4 bytes
+| 4-7        |File size (integer) |Size of the overall file - 8 bytes                                |4 bytes
+| 8-11        |"WAVE"              |File Type Header. For our purposes, it always equals "WAVE".     |4 bytes
+|12-15	      |"fmt "              |Format chunk marker. Includes trailing null                      |4 bytes
+|16-19        |16                  |Length of format data as listed above                            |4 bytes
+|20-21        |1                   |Type of format (1 is linear PCM)                                 |2 bytes
+|22-23        |2                   |Number of Channels                                               |2 bytes
+|24-27        |44100               |Sample Rate - Number of Samples per second [Hz].|2 bytes         |4 bytes
+|28-31        |176400              |Bytes per second = speed of data stream (Sample Rate * BitsPerSample * Channels) / 8.   |4 bytes
+|32-33        |4                   |Block alignment (BitsPerSample * Channels) / 8.1 - 8 bit mono2 - 8 bit stereo/16 bit mono4 - 16 bit stereo |2 bytes
+|34-35        |16                  |Bits per sample                                                  |2 bytes
+|36-39        |"data"	           |"data" chunk header. Marks the beginning of the data section.    |4 bytes
+|40-43        |Size of data	   |Number of bytes of data that is included in data section         |4 bytes
+
+The rest is audio data.  
+Source: http://www.topherlee.com/software/pcm-tut-wavformat.html
+
+**Caution:**  Order of samples in a stereo wave file  
+
+|Sample 1 - Left |Sample 1 - Right |Sample 2 - Left | Sample 2 - Right | ... |
+|----------------|-----------------|----------------|------------------|-----|
