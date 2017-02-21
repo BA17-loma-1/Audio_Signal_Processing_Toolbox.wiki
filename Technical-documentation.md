@@ -37,7 +37,7 @@ Example:
 |16-19        |16                  |Length of format data as listed above                            |4 bytes
 |20-21        |1                   |Type of format (1 is linear PCM)                                 |2 bytes
 |22-23        |2                   |Number of Channels                                               |2 bytes
-|24-27        |44100               |Sample Rate - Number of Samples per second [Hz].|2 bytes         |4 bytes
+|24-27        |44100               |Sample Rate - Number of Samples per second [kSPS or Hz].|2 bytes         |4 bytes
 |28-31        |176400              |Bytes per second = speed of data stream (Sample Rate * BitsPerSample * Channels) / 8.   |4 bytes
 |32-33        |4                   |Block alignment (BitsPerSample * Channels) / 8.1 - 8 bit mono2 - 8 bit stereo/16 bit mono4 - 16 bit stereo |2 bytes
 |34-35        |16                  |Bits per sample                                                  |2 bytes
