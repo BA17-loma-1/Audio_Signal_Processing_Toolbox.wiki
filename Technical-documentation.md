@@ -25,6 +25,7 @@
         xx(n+1) = 1/N * xn;
     end
 
+
 ## Wave file header format specification
 Example:  
 
@@ -53,3 +54,15 @@ http://soundfile.sapp.org/doc/WaveFormat/
 
 |Sample 1 - Left |Sample 1 - Right |Sample 2 - Left | Sample 2 - Right | ... |
 |----------------|-----------------|----------------|------------------|-----|
+
+
+## Convert linear PCM data to float
+
+16 bit PCM audio data is stored as signed 16 bit integers in the range -32768 to 32767 (or short in Java).
+If for some reason you are using >16 bit integers, we need additional bounding to make sure the float value lies in the range [-1,1].  
+Convert to float:  
+
+    short data = ... // get 2 bytes of PCM data
+    float f = ((float) data) / (float) 32768
+    if (f > 1) f = 1;
+    if (f < -1) f = -1;
