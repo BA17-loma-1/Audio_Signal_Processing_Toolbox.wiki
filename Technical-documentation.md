@@ -40,7 +40,7 @@ Example:
 |22-23        |2                   |Number of Channels                                               |2 bytes
 |24-27        |44100               |Sample Rate - Number of Samples per second [kSPS or Hz].|4 bytes         |4 bytes
 |28-31        |176400              |Bytes per second = speed of data stream (Sample Rate * BitsPerSample * Channels) / 8.   |4 bytes
-|32-33        |4                   |Block alignment (BitsPerSample * Channels) / 8.1 - 8 bit mono2 - 8 bit stereo/16 bit mono4 - 16 bit stereo. **The number of bytes for one sample including all channels.** |2 bytes
+|32-33        |4                   |Block alignment = (BitsPerSample * Channels) / 8.       1 byte = 8 bit mono,  2 bytes = 8 bit stereo/16 bit mono,  4  bytes = 16 bit stereo.  **The number of bytes for one sample including all channels.** |2 bytes
 |34-35        |16                  |Quantization bits per sample                                                  |2 bytes
 |36-39        |"data"	           |"data" chunk header. Marks the beginning of the data section.    |4 bytes
 |40-43        |Size of data	   |Number of bytes of data that is included in data section         |4 bytes
@@ -62,7 +62,7 @@ http://soundfile.sapp.org/doc/WaveFormat/
 ## Convert linear PCM data to float
 
 16-bit PCM audio data is stored as signed 16-bit integers in the range -32768 to 32767 (or short in Java).
-If for some reason you are using >16 bit integers, we need additional bounding to make sure the float value lies in the range [-1,1].  
+If for some reason you are using >16 bit integers, we need additional bounding to make that sure the float values lie in the range [-1,1].  
 Convert to float:  
 
     short data = ... // get 2 bytes of PCM data
