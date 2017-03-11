@@ -23,3 +23,12 @@ Jack is the new Android toolchain for building.
 However, it fails to build our project with the dependency org.apache.commons.math3.
 Since Java language level 1.8 is not supported in API 19, we can build without Jack.
 To fix this delete jackOptions and compileOptions in your module-level build.gradle file.
+
+
+## External SD card in Android Virtual Device (emulator)
+In the Android Virtual Device Manager click on the down arrow of your device and select "Show on disk".  
+Open the config.ini and set the lines:  
+
+hw.sdCard=yes  
+hw.sdCard.path=PATH_TO_YOUR_SDCARD_IMAGE  
+sdcard.path=PATH_TO_YOUR_SDCARD_IMAGE  
