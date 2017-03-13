@@ -16,7 +16,10 @@ Enter the following in the module-level **build.gradle** file:
     }
 
 ## Static code analysis
-We use FindBugs to identify bad practice, dodgy code, vulnerabilities and potential performance issues.
+We use FindBugs to identify bad practice, dodgy code, vulnerabilities and potential performance issues. Installation is done easily as a plugin in Android Studio.  
+FindBugs for Gradle API doc: [Gradle FindBugs](https://docs.gradle.org/current/dsl/org.gradle.api.plugins.quality.FindBugs.html)  
+Further information: [SCA with FindBugs](https://androidbycode.wordpress.com/2015/02/13/static-code-analysis-automation-using-findbugs-android-studio/)
+
 
 ## Jack compiler
 Jack is the new Android toolchain for building.
