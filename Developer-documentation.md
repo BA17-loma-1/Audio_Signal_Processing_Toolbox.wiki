@@ -27,8 +27,9 @@ To fix this delete jackOptions and compileOptions in your module-level build.gra
 
 ## External SD card in Android Virtual Device (emulator)
 In the Android Virtual Device Manager click on the down arrow of your device and select "Show on disk".  
-Open the config.ini and set the lines:  
-
+Open config.ini and set the line:  
+sdcard.path=PATH_TO_YOUR_SDCARD_IMAGE  
+  
+Open hardware-qemu.ini and set the lines:  
 hw.sdCard=yes  
 hw.sdCard.path=PATH_TO_YOUR_SDCARD_IMAGE  
-sdcard.path=PATH_TO_YOUR_SDCARD_IMAGE  
