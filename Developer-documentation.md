@@ -29,11 +29,22 @@ To fix this delete jackOptions and compileOptions in your module-level build.gra
 
 
 ## External SD card in Android Virtual Device (emulator)
-You can create a FAT32 disk image with the **mksdcard** tool and load it in the emulator. Create a new SD card image:  
+You can create a FAT32 disk image with the **mksdcard** tool and load it in the emulator. First create a new SD card image:  
 
     mksdcard -l mySDCard 1024M SDCardFile.img  
 
-Open your Android Virtual Device and click on "Show Advances Settings". Select "External file" and specify the path to your SD card disk image file. Finish the device configuration.
+Next mount the SD card disk image:  
+
+    sudo mkdir /media/sdcard
+    sudo mount -o loop SDCardFile.img /media/sdcard
+
+Now you can add some content to the  SD card disk image.  
+
+When you are done unmount the image:  
+
+    sudo unmount /media/sdcard
+
+Now open the Virtual Device Configuration of your emulator in Android Studio and click on "Show Advances Settings". Select "External file" and specify the path to your SD card disk image file. Finish the device configuration.
 
 Next, in the Android Virtual Device Manager click on the down arrow of your device and select "Show on disk".  
 Open config.ini and set the line:  
