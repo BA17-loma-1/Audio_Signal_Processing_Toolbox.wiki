@@ -46,8 +46,7 @@ When you are done unmount the image:
 
 Now open the Virtual Device Configuration of your emulator in Android Studio and click on "Show Advances Settings". Select "External file" and specify the path to your SD card disk image file. Finish the device configuration.
 
-Next, in the Android Virtual Device Manager click on the down arrow of your device and select "Show on disk".  
-Open config.ini and set the line:  
+Next, in the Android Virtual Device Manager click on the down arrow of your device and select "Show on disk". Open config.ini and set the line:  
 
     sdcard.path=PATH_TO_YOUR_SDCARD_IMAGE  
   
