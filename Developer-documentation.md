@@ -42,7 +42,7 @@ Now you can add some content to the  SD card disk image.
 
 When you are done unmount the image:  
 
-    sudo unmount /media/sdcard
+    sudo umount /media/sdcard
 
 Now open the Virtual Device Configuration of your emulator in Android Studio and click on "Show Advances Settings". Select "External file" and specify the path to your SD card disk image file. Finish the device configuration.
 
