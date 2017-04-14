@@ -1,5 +1,5 @@
 # Audio Signal Processing Toolbox for Android
-## ZHAW School of Engineering, bachelor thesis 2017 in computer science
+## ZHAW School of Engineering - 2017 bachelor thesis in computer science
 
 ## Repositories
 | Repository |  Status | Image |
