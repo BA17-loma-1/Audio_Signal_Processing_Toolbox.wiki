@@ -28,6 +28,14 @@ You can visually analyse the signal in real time in the time and frequency domai
 <p align="center">
   <figcaption>Fig. 3:  Spectrogram of 1 kHz sawtooth signal</figcaption>
 </p>
+<p align="center">
+  <figure>
+  <img src="https://www.georgiou.ch/zhaw/bait17/img/aspta_screenshot04.png" alt="Spectrogram ringmod + bitcrusher">
+  </figure>
+</p>
+<p align="center">
+  <figcaption>Fig. 4:  Ring modulator + bitcrusher = fun</figcaption>
+</p>
 
 ## Repositories
 | Repository |  Status | Image |
