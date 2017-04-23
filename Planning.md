@@ -2,4 +2,4 @@
 
 Identified | Progress | Resolved
 -----------|-------------|---------
-Flüssige Audiowiedergabe bei aktiviertem Filter | resolved | 09.04.2017 |
+Smooth audio playback with filter activated | resolved | 09.04.2017 |
