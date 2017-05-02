@@ -5,37 +5,57 @@ This app is developed at [Zurich University of Applied Sciences](https://www.zha
 This toolbox includes four types of FIR filters and various other audio effects. These filters and effects can be chained in series.  
 You can visually analyse the audio signal in real time in the time and frequency domain. Also you can compare the signal before and after it passes the filter and effects chain.
 
-<p align="center">
-  <figure>
+<table>
+<tbody>
+<tr>
+<td>
+<figure>
+    <img src="https://www.georgiou.ch/zhaw/bait17/img/aspta_screenshot07.png" alt="Filter and audio effects chain">
+  </figure>
+<p><figcaption>Fig. 1:  Filter and audio effects chain</figcaption></p>
+</td>
+<td>
+<figure>
+    <img src="https://www.georgiou.ch/zhaw/bait17/img/aspta_screenshot08.png" alt="Audio effects settings">
+  </figure>
+<p><figcaption>Fig. 2:  Audio effects settings</figcaption></p>
+</td>
+<td>
+<figure>
+    <img src="https://www.georgiou.ch/zhaw/bait17/img/aspta_screenshot10.png" alt="Visualisation configuration">
+  </figure>
+<p><figcaption>Fig. 3:  Visualisation configuration</figcaption></p>
+</td>
+</tr>
+<tr>
+<td>
+<figure>
+    <img src="https://www.georgiou.ch/zhaw/bait17/img/aspta_screenshot09.png" alt="Waveform view">
+  </figure>
+<p><figcaption>Fig. 4:  Waveform view</figcaption></p>
+</td>
+<td>
+<figure>
     <img src="https://www.georgiou.ch/zhaw/bait17/img/aspta_screenshot01.png" alt="Waveform and spectrogram view">
   </figure>
-</P>
-<P align="center">
-    <figcaption>Fig. 1:  Time and frequency domain visualisation</figcaption>
-</P>
-<p align="center">
+<p><figcaption>Fig. 5:  Time and frequency domain visualisation</figcaption></p>
+</td>
+<td>
   <figure>
   <img src="https://www.georgiou.ch/zhaw/bait17/img/aspta_screenshot02.png" alt="Spectrogram view 1" />
   </figure>
-</p>
-<p align="center">
-  <figcaption>Fig. 2:  Spectrogram</figcaption>
-</p>
-<p align="center">
-  <figure>
-  <img src="https://www.georgiou.ch/zhaw/bait17/img/aspta_screenshot03.png" alt="Spectrogram view 2">
-  </figure>
-</p>
-<p align="center">
-  <figcaption>Fig. 3:  Spectrogram of 1 kHz sawtooth signal</figcaption>
-</p>
+ <figcaption>Fig. 6:  Spectrogram</figcaption>
+</td>
+</tr>
+</tbody>
+</table>
 <p align="center">
   <figure>
   <img src="https://www.georgiou.ch/zhaw/bait17/img/aspta_screenshot04.png" alt="Spectrogram ringmod + bitcrusher">
   </figure>
 </p>
 <p align="center">
-  <figcaption>Fig. 4:  Ring modulator + bitcrusher = fun</figcaption>
+  <figcaption>Fig. 7:  Ring modulator + bitcrusher = fun</figcaption>
 </p>
 
 # Credits
