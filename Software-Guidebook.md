@@ -1,3 +1,3 @@
-## Signal flow inside Android app
+## Signal flow inside Audio Signal Processing Toolbox app
 
 ![Signal flow](http://www.georgiou.ch/zhaw/bait17/img/signal_flow.png)
