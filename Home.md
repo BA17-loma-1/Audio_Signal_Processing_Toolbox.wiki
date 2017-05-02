@@ -11,6 +11,8 @@ You can visually analyse the audio signal in real time in the time and frequency
   </figure>
 </P>
 <P align="center">
+
+
     <figcaption>Fig. 1:  Time and frequency domain visualisation</figcaption>
 </P>
 <p align="center">
@@ -37,3 +39,9 @@ You can visually analyse the audio signal in real time in the time and frequency
 <p align="center">
   <figcaption>Fig. 4:  Ring modulator + bitcrusher = fun</figcaption>
 </p>
+
+# Credits
+
+Audio Signal Processing Toolbox for Android uses different libraries and algorithms:  
+* [JTransforms](https://sites.google.com/site/piotrwendykier/software/jtransforms): first open source, multithreaded FFT library written in pure Java by _Piotr Wendykier_
+* [JavaZOOM JLayer](http://www.javazoom.net/javalayer/javalayer.html): MP3 decoder/player/converter library for Java
