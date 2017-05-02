@@ -1,8 +1,9 @@
 # Audio Signal Processing Toolbox for Android
-## ZHAW School of Engineering - 2017 bachelor thesis in computer science
 
-The app lets you playback audio files and manipulate the audio signals with various filters and other audio effects.  
-You can visually analyse the signal in real time in the time and frequency domain. Choose whether you want a pre or post filter view.  
+This app is developed at [Zurich University of Applied Sciences](https://www.zhaw.ch/engineering) for the [Centre for Signal Processing / Communications Engineering](https://www.zhaw.ch/en/engineering/institutes-centres/zsn/) by two computer science students as part of their bachelor thesis.  
+
+It is a toolbox for audio processing and visualisation and includes four types of FIR filters and various other audio effects. These filters and effects can be chained in series.  
+You can visually analyse the audio signal in real time in the time and frequency domain. Also you can compare the signal before and after it passes the filter and effects chain.
 
 <p align="center">
   <figure>
@@ -36,8 +37,3 @@ You can visually analyse the signal in real time in the time and frequency domai
 <p align="center">
   <figcaption>Fig. 4:  Ring modulator + bitcrusher = fun</figcaption>
 </p>
-
-## Repositories
-| Repository |  Status | Image |
-| --- | --- | --- |
-| [BA17-loma-1/Audio_Signal_Processing_Toolbox](https://github.com/BA17-loma-1/Audio_Signal_Processing_Toolbox) | [![Build Status](https://travis-ci.org/BA17-loma-1/Audio_Signal_Processing_Toolbox.svg?branch=master)](https://travis-ci.org/BA17-loma-1/Audio_Signal_Processing_Toolbox) [![Coverage Status](https://coveralls.io/repos/github/BA17-loma-1/Audio_Signal_Processing_Toolbox/badge.svg?branch=master)](https://coveralls.io/github/BA17-loma-1/Audio_Signal_Processing_Toolbox?branch=master) |
