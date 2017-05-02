@@ -2,7 +2,7 @@
 
 This app is developed at [Zurich University of Applied Sciences](https://www.zhaw.ch/engineering) for the [Centre for Signal Processing / Communications Engineering](https://www.zhaw.ch/en/engineering/institutes-centres/zsn/) by two computer science students as part of their bachelor thesis.  
 
-It is a toolbox for audio processing and visualisation and includes four types of FIR filters and various other audio effects. These filters and effects can be chained in series.  
+This toolbox includes four types of FIR filters and various other audio effects. These filters and effects can be chained in series.  
 You can visually analyse the audio signal in real time in the time and frequency domain. Also you can compare the signal before and after it passes the filter and effects chain.
 
 <p align="center">
