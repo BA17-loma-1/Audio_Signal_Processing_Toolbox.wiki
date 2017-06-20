@@ -70,7 +70,7 @@ Another interesting functionality of the app is the concatenation of frequency-s
   <figcaption>Fig. 7:  Ring modulator + bitcrusher = fun</figcaption>
 </p>
 
-# Credits
+## Credits
 
 Audio Signal Processing Toolbox for Android uses different libraries and algorithms:  
 * [JTransforms](https://sites.google.com/site/piotrwendykier/software/jtransforms): first open source, multithreaded FFT library written in pure Java by _Piotr Wendykier_
