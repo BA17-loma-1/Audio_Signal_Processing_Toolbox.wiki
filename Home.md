@@ -1,9 +1,21 @@
 # Audio Signal Processing Toolbox for Android
 
+## Abstract
+
 This app is developed at [Zurich University of Applied Sciences](https://www.zhaw.ch/engineering) for the [Centre for Signal Processing / Communications Engineering](https://www.zhaw.ch/en/engineering/institutes-centres/zsn/) by two computer science students as part of their bachelor thesis.  
 
-This toolbox includes four types of FIR filters and various other audio effects. These filters and effects can be chained in series.  
-You can visually analyse the audio signal in real time in the time and frequency domain. Also you can compare the signal before and after it passes the filter and effects chain.
+The wide distribution and ease of use of the Android operating system provides an exciting platform to demonstrate the possibilities of digital signal processing in real time on mobile terminals. Signal processing can be computationally demanding (e.g. long FIR filters) and therefore requires powerful CPUs.
+
+The application provides possibilities to analyse the processed audio signals. The audio source can be either a WAV or MP3 file or a web stream, such as Spotify.
+
+The decoded audio samples are processed in real time by sound effects or filters and then directed to the sound output. In addition, the audio signal can be visualised simultaneously in the time and frequency domain.
+
+Various effects are available to process the audio signals. In addition to the linear-phase FIR filters, the app also includes modulation effects, bitcrusher and nonlinear distortion units.
+
+A central feature of this app is the capability to visualise the audio signals. The user can view the temporal progression of an audio signal (waveform) as well as the frequency spectrum in a spectrogram at the same time.
+
+Another interesting functionality of the app is the concatenation of frequency-selective filters and (nonlinear) audio effects. Up to four such audio effects can be connected in series. 
+
 
 <table>
 <tbody>
